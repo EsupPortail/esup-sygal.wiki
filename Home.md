@@ -1,1 +1,1 @@
-Welcome to the sygal wiki!
+Welcome to the ESUP-SYGAL wiki!
